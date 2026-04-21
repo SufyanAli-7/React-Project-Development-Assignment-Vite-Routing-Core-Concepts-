@@ -12,6 +12,59 @@ const Hero = () => {
       soundRef.current.play()
     }
   }
+
+  const students = [
+    {
+      id: 1,
+      name: "Ali Khan",
+      age: 21,
+      gender: "Male",
+      city: "Lahore",
+      country: "Pakistan",
+      course: "BS Computer Science",
+      email: "ali.khan@example.com",
+    },
+    {
+      id: 2,
+      name: "Ayesha Malik",
+      age: 20,
+      gender: "Female",
+      city: "Karachi",
+      country: "Pakistan",
+      course: "BS Information Technology",
+      email: "ayesha.malik@example.com",
+    },
+    {
+      id: 3,
+      name: "Hassan Ahmed",
+      age: 22,
+      gender: "Male",
+      city: "Islamabad",
+      country: "Pakistan",
+      course: "BS Software Engineering",
+      email: "hassan.ahmed@example.com",
+    },
+    {
+      id: 4,
+      name: "Fatima Noor",
+      age: 19,
+      gender: "Female",
+      city: "Faisalabad",
+      country: "Pakistan",
+      course: "BBA",
+      email: "fatima.noor@example.com",
+    },
+    {
+      id: 5,
+      name: "Usman Raza",
+      age: 23,
+      gender: "Male",
+      city: "Peshawar",
+      country: "Pakistan",
+      course: "BS Artificial Intelligence",
+      email: "usman.raza@example.com",
+    },
+  ]
   return (
     <main>
       <div className="container">
@@ -23,8 +76,37 @@ const Hero = () => {
             Get Source Code
           </Link>
         </Button>
-
         <audio ref={soundRef} src={sound} />
+        <div className="table-responsive">
+        <table className="table mt-4 border table-striped table-hover">
+          <thead>
+            <tr>
+              <th >#</th>
+              <th >Name</th>
+              <th >Age</th>
+              <th >Gender</th>
+              <th >City</th>
+              <th >Country</th>
+              <th >Course</th>
+              <th >Email</th>
+            </tr>
+          </thead>
+          <tbody>
+            {students.map((student) => (
+              <tr key={student.id}>
+                <th >{student.id}</th>
+                <td>{student.name}</td>
+                <td>{student.age}</td>
+                <td>{student.gender}</td>
+                <td>{student.city}</td>
+                <td>{student.country}</td>
+                <td>{student.course}</td>
+                <td>{student.email}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        </div>
       </div>
     </main>
   )
