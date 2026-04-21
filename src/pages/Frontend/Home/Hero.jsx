@@ -72,7 +72,7 @@ const Hero = () => {
         <h1 className="text-center">{user?.email}</h1>
         <p className='text-center'>We are glad to have you here. Explore our content and enjoy your stay!👇</p>
         <Button type="primary" size="large" className="d-block mx-auto" onClick={playSound}>
-          <Link className="text-decoration-none" to="https://github.com/SufyanAli-7/React-Basic-Setup-Routing-Assignment" target="_blank" rel="noopener noreferrer">
+          <Link className="text-decoration-none" to="https://github.com/SufyanAli-7/React-Project-Development-Assignment-Vite-Routing-Core-Concepts-" target="_blank" rel="noopener noreferrer">
             Get Source Code
           </Link>
         </Button>
